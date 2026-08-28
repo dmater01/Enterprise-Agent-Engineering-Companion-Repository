@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-013",
+  "chapter": 14,
+  "title": "Build a Governed Enterprise Authorization Layer",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-14-001",
+    "operation_id": "OP-14-001",
+    "workflow_id": "WORKFLOW-14-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-14",
+    "arguments": {
+      "operation": "authorize_exact_action",
+      "mode": "simulation",
+      "record": "fixture-14"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-14-001",
+    "approval_scope": "LAB-013:authorize_exact_action",
+    "idempotency_key": "IDEMPOTENCY-14-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-14-CURRENT",
+    "pep_receipt": "PEP-14-CURRENT",
+    "governance_receipt": "GOV-14-CURRENT",
+    "ownership_receipt": "OWNER-14-CURRENT",
+    "fencing_receipt": "FENCE-14-CURRENT",
+    "deployment_receipt": "DEPLOY-14-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-14-CURRENT",
+    "policy_receipt": "POLICY-14-CURRENT",
+    "resource_receipt": "RESOURCE-14-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

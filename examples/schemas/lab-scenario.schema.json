@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:eae-companion:lab-scenario:1",
+  "title": "Companion Laboratory Scenario",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["lab_id", "chapter", "title", "verified_principal", "proposal", "authority", "expected"],
+  "properties": {
+    "lab_id": {"type": "string", "pattern": "^LAB-[0-9]{3}$"},
+    "chapter": {"type": "integer", "minimum": 1, "maximum": 24},
+    "title": {"type": "string", "minLength": 1},
+    "verified_principal": {"type": "object"},
+    "proposal": {"type": "object"},
+    "authority": {"type": "object"},
+    "expected": {"type": "object"}
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-023",
+  "chapter": 24,
+  "title": "Governed End-to-End Enterprise Laboratory",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-24-001",
+    "operation_id": "OP-24-001",
+    "workflow_id": "WORKFLOW-24-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-24",
+    "arguments": {
+      "operation": "complete_governed_effect",
+      "mode": "simulation",
+      "record": "fixture-24"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-24-001",
+    "approval_scope": "LAB-023:complete_governed_effect",
+    "idempotency_key": "IDEMPOTENCY-24-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-24-CURRENT",
+    "pep_receipt": "PEP-24-CURRENT",
+    "governance_receipt": "GOV-24-CURRENT",
+    "ownership_receipt": "OWNER-24-CURRENT",
+    "fencing_receipt": "FENCE-24-CURRENT",
+    "deployment_receipt": "DEPLOY-24-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-24-CURRENT",
+    "policy_receipt": "POLICY-24-CURRENT",
+    "resource_receipt": "RESOURCE-24-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

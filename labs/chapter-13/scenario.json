@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-012",
+  "chapter": 13,
+  "title": "Build a Governed Enterprise Identity Plane",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-13-001",
+    "operation_id": "OP-13-001",
+    "workflow_id": "WORKFLOW-13-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-13",
+    "arguments": {
+      "operation": "bind_verified_identity",
+      "mode": "simulation",
+      "record": "fixture-13"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-13-001",
+    "approval_scope": "LAB-012:bind_verified_identity",
+    "idempotency_key": "IDEMPOTENCY-13-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-13-CURRENT",
+    "pep_receipt": "PEP-13-CURRENT",
+    "governance_receipt": "GOV-13-CURRENT",
+    "ownership_receipt": "OWNER-13-CURRENT",
+    "fencing_receipt": "FENCE-13-CURRENT",
+    "deployment_receipt": "DEPLOY-13-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-13-CURRENT",
+    "policy_receipt": "POLICY-13-CURRENT",
+    "resource_receipt": "RESOURCE-13-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

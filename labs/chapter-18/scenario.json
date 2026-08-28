@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-017",
+  "chapter": 18,
+  "title": "Build a Governed Enterprise AI Risk Control Plane",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-18-001",
+    "operation_id": "OP-18-001",
+    "workflow_id": "WORKFLOW-18-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-18",
+    "arguments": {
+      "operation": "evaluate_risk_treatment",
+      "mode": "simulation",
+      "record": "fixture-18"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-18-001",
+    "approval_scope": "LAB-017:evaluate_risk_treatment",
+    "idempotency_key": "IDEMPOTENCY-18-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-18-CURRENT",
+    "pep_receipt": "PEP-18-CURRENT",
+    "governance_receipt": "GOV-18-CURRENT",
+    "ownership_receipt": "OWNER-18-CURRENT",
+    "fencing_receipt": "FENCE-18-CURRENT",
+    "deployment_receipt": "DEPLOY-18-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-18-CURRENT",
+    "policy_receipt": "POLICY-18-CURRENT",
+    "resource_receipt": "RESOURCE-18-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

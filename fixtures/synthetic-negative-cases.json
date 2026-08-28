@@ -1,0 +1,11 @@
+{
+  "provenance": "Generated companion fixture; no external source data",
+  "cases": [
+    {"name": "stale-authorization", "mutation": "authorization"},
+    {"name": "tenant-mismatch", "mutation": "tenant_id"},
+    {"name": "deployment-mismatch", "mutation": "deployment_version"},
+    {"name": "lifecycle-mismatch", "mutation": "lifecycle_version"},
+    {"name": "policy-mismatch", "mutation": "policy_version"},
+    {"name": "resource-mismatch", "mutation": "resource_version"}
+  ]
+}

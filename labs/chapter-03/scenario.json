@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-004",
+  "chapter": 3,
+  "title": "Engineer an auditable hospital incident context",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-03-001",
+    "operation_id": "OP-03-001",
+    "workflow_id": "WORKFLOW-03-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-03",
+    "arguments": {
+      "operation": "assemble_incident_context",
+      "mode": "simulation",
+      "record": "fixture-03"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-03-001",
+    "approval_scope": "LAB-004:assemble_incident_context",
+    "idempotency_key": "IDEMPOTENCY-03-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-03-CURRENT",
+    "pep_receipt": "PEP-03-CURRENT",
+    "governance_receipt": "GOV-03-CURRENT",
+    "ownership_receipt": "OWNER-03-CURRENT",
+    "fencing_receipt": "FENCE-03-CURRENT",
+    "deployment_receipt": "DEPLOY-03-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-03-CURRENT",
+    "policy_receipt": "POLICY-03-CURRENT",
+    "resource_receipt": "RESOURCE-03-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

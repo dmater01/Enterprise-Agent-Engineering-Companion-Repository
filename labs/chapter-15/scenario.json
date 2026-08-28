@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-014",
+  "chapter": 15,
+  "title": "Build a Governed Enterprise Policy Lifecycle",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-15-001",
+    "operation_id": "OP-15-001",
+    "workflow_id": "WORKFLOW-15-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-15",
+    "arguments": {
+      "operation": "evaluate_current_policy",
+      "mode": "simulation",
+      "record": "fixture-15"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-15-001",
+    "approval_scope": "LAB-014:evaluate_current_policy",
+    "idempotency_key": "IDEMPOTENCY-15-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-15-CURRENT",
+    "pep_receipt": "PEP-15-CURRENT",
+    "governance_receipt": "GOV-15-CURRENT",
+    "ownership_receipt": "OWNER-15-CURRENT",
+    "fencing_receipt": "FENCE-15-CURRENT",
+    "deployment_receipt": "DEPLOY-15-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-15-CURRENT",
+    "policy_receipt": "POLICY-15-CURRENT",
+    "resource_receipt": "RESOURCE-15-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "book": "Enterprise Agent Engineering",
+  "version": "v1.0.0",
+  "git_tag_commit": "22f23ea7c59bd8f578c19864b9ed343da9550d8b",
+  "canonical_assembled_markdown": {
+    "path": "book.md",
+    "sha256": "f82239f37e2f4216c27c0bfec267a6d8edf0d72aae33157df1d349283247a50c"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "path": "book/chapters/chapter-01-model-engineering.md",
+      "sha256": "0ad53f2ed5cb0274387cc7390ef9402db2510e4cb4e72e5c18d00e0720e77cf6"
+    },
+    {
+      "chapter": 2,
+      "path": "book/chapters/chapter-02-prompt-engineering.md",
+      "sha256": "07c2d650dda3f2b31c112a67e67dc34e782d4c6608e2de66f71a7a752f85f5c6"
+    },
+    {
+      "chapter": 3,
+      "path": "book/chapters/chapter-03-context-engineering.md",
+      "sha256": "33c03588ba3d9da78dee054b5846ea28ab3d0a2580a3b281de8a4f90fc9f73e7"
+    },
+    {
+      "chapter": 4,
+      "path": "book/chapters/chapter-04-context-architecture.md",
+      "sha256": "777438cc5ee37280d2f666b6e0254f5138977e1c93ee6687cceacfc92af49bc9"
+    },
+    {
+      "chapter": 5,
+      "path": "book/chapters/chapter-05-memory-engineering.md",
+      "sha256": "c5c1946138e5c3f788b77f28c816f40d4a0f4e97fe8ef2bef031d5778466510c"
+    },
+    {
+      "chapter": 6,
+      "path": "book/chapters/chapter-06-knowledge-engineering.md",
+      "sha256": "166f2c31b06a5a5d30505fb359043a402affc601bb35297d1fb966108ef9a569"
+    },
+    {
+      "chapter": 7,
+      "path": "book/chapters/chapter-07-tool-engineering.md",
+      "sha256": "e37413fa287cb7101a47826c7524d8aa02683a15febb6dbcc21c003157069124"
+    },
+    {
+      "chapter": 8,
+      "path": "book/chapters/chapter-08-skill-engineering.md",
+      "sha256": "0a3ecedc8a2607a3dc3652e5a47f7a59e00a1c2ff337efd6682c6453bce7ab0f"
+    },
+    {
+      "chapter": 9,
+      "path": "book/chapters/chapter-09-workflow-engineering.md",
+      "sha256": "b5f8ca063ab8ed13b57d3e425e6650d47b2df69fe161906dd9647708629bfb07"
+    },
+    {
+      "chapter": 10,
+      "path": "book/chapters/chapter-10-orchestration-engineering.md",
+      "sha256": "1e194993d7837205410e3630971ebb1095d14f9d11b73b87c55fbe3988437744"
+    },
+    {
+      "chapter": 11,
+      "path": "book/chapters/chapter-11-multi-agent-systems.md",
+      "sha256": "413b3a373227f2b74e6513cc3ccec4cc573dd88410ac875051dbaad1124991fb"
+    },
+    {
+      "chapter": 12,
+      "path": "book/chapters/chapter-12-agent-communication.md",
+      "sha256": "e7bfeb902600c467056c830ebbfa035961a4352925f61ea9e1f98e888e4b8efa"
+    },
+    {
+      "chapter": 13,
+      "path": "book/chapters/chapter-13-identity-engineering.md",
+      "sha256": "97dfc707ca7ae4f4a69cc132fa40fbfb3a8268f8f658989123f57bc0e93756c1"
+    },
+    {
+      "chapter": 14,
+      "path": "book/chapters/chapter-14-authorization-engineering.md",
+      "sha256": "9b6afc6adc1ab686928187a9a103f75d7df47fbfe7f9168ff6f1430996ed19a1"
+    },
+    {
+      "chapter": 15,
+      "path": "book/chapters/chapter-15-policy-engineering.md",
+      "sha256": "0c799a26a340d44219db2efcbe1eb76b0d75d11a9c284f3928bf99aa9c607db4"
+    },
+    {
+      "chapter": 16,
+      "path": "book/chapters/chapter-16-governance-engineering.md",
+      "sha256": "931ccfa6f3834255ff2781eb9824d815d7a7762dc4dbb6b9fa2f8fd873b8a2c5"
+    },
+    {
+      "chapter": 17,
+      "path": "book/chapters/chapter-17-compliance-engineering.md",
+      "sha256": "65db0ba2085fff1e9294082998efd4746659c33ee16cd7426bf3d54f31e84a2f"
+    },
+    {
+      "chapter": 18,
+      "path": "book/chapters/chapter-18-risk-engineering.md",
+      "sha256": "61af8f95fa13c4afa9bb4e99d2abab3d05429ba68a142939f9ab34ce379a0c23"
+    },
+    {
+      "chapter": 19,
+      "path": "book/chapters/chapter-19-enterprise-ai-architecture.md",
+      "sha256": "95f72ce82469f4e012afc881d143dba8a057a5d4afa88d3f9a5347a28ed6af93"
+    },
+    {
+      "chapter": 20,
+      "path": "book/chapters/chapter-20-enterprise-ai-operations.md",
+      "sha256": "f6b7a7ef401d05ccb4df60c87c550139d4141ccf1d30f93cfa6fdb6fde62a7be"
+    },
+    {
+      "chapter": 21,
+      "path": "book/chapters/chapter-21-enterprise-ai-security.md",
+      "sha256": "13f4f9fb7c4700337e822e08c8ce2db9f0af1e8f2e4ef8a009e994db825a1645"
+    },
+    {
+      "chapter": 22,
+      "path": "book/chapters/chapter-22-enterprise-ai-reliability-and-resilience.md",
+      "sha256": "6ff38fed68197d07aa5e3456e54f150e22aed735129d75677bb33058084bc1b7"
+    },
+    {
+      "chapter": 23,
+      "path": "book/chapters/chapter-23-enterprise-ai-lifecycle-engineering.md",
+      "sha256": "a913577ae415a50ecbd9cc72a205e424c79b127e4ce6de329e64c2c5dd300ec2"
+    },
+    {
+      "chapter": 24,
+      "path": "book/chapters/chapter-24-enterprise-ai-reference-architecture-and-future-directions.md",
+      "sha256": "b7babb0be26be5ba178e80c8a3816ec27c6753ed39b8ede1244488606a811428"
+    }
+  ]
+}

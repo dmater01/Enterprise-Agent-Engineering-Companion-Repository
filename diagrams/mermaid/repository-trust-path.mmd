@@ -1,0 +1,14 @@
+flowchart LR
+    A[Synthetic request] --> B[Verified test principal]
+    B --> C[Immutable exact-action contract]
+    C --> D[Fresh receiver-side authority validation]
+    D --> E[STARTED journal entry]
+    E --> F{Idempotency lookup}
+    F -->|not applied| G[In-memory demo effect]
+    F -->|already applied| H[Bind existing receipt]
+    G --> I[Effect receipt]
+    H --> I
+    I --> J[Verify]
+    J --> K[Commit]
+    K --> L[Reconcile]
+    D -->|stale or mismatched| M[Fail closed: no effect]

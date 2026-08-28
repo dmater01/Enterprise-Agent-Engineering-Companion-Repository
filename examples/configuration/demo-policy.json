@@ -1,0 +1,9 @@
+{
+  "policy_id": "demo-policy-v1",
+  "environment": "development",
+  "allowed_service": "in-memory-demo-receiver",
+  "network_effects_allowed": false,
+  "require_exact_action_binding": true,
+  "require_current_authority": true,
+  "require_reconciliation": true
+}

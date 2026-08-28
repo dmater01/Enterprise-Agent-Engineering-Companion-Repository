@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-016",
+  "chapter": 17,
+  "title": "Build a Governed Continuous-Compliance Control Plane",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-17-001",
+    "operation_id": "OP-17-001",
+    "workflow_id": "WORKFLOW-17-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-17",
+    "arguments": {
+      "operation": "collect_compliance_evidence",
+      "mode": "simulation",
+      "record": "fixture-17"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-17-001",
+    "approval_scope": "LAB-016:collect_compliance_evidence",
+    "idempotency_key": "IDEMPOTENCY-17-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-17-CURRENT",
+    "pep_receipt": "PEP-17-CURRENT",
+    "governance_receipt": "GOV-17-CURRENT",
+    "ownership_receipt": "OWNER-17-CURRENT",
+    "fencing_receipt": "FENCE-17-CURRENT",
+    "deployment_receipt": "DEPLOY-17-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-17-CURRENT",
+    "policy_receipt": "POLICY-17-CURRENT",
+    "resource_receipt": "RESOURCE-17-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

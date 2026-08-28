@@ -1,0 +1,49 @@
+{
+  "lab_id": "LAB-020",
+  "chapter": 21,
+  "title": "Governed Enterprise AI Security laboratory",
+  "verified_principal": {
+    "principal_id": "principal-demo-001",
+    "tenant_id": "tenant-synthetic",
+    "environment": "development",
+    "authentication_method": "test-harness"
+  },
+  "proposal": {
+    "action_id": "ACTION-21-001",
+    "operation_id": "OP-21-001",
+    "workflow_id": "WORKFLOW-21-001",
+    "agent_id": "agent-demo-001",
+    "target_resource": "synthetic-resource-21",
+    "arguments": {
+      "operation": "contain_security_event",
+      "mode": "simulation",
+      "record": "fixture-21"
+    },
+    "service_id": "in-memory-demo-receiver",
+    "service_contract_version": "1.0",
+    "resource_version": "resource-v1",
+    "deployment_version": "demo-deployment-v1",
+    "lifecycle_version": "active-v1",
+    "policy_version": "demo-policy-v1",
+    "approval_id": "APPROVAL-21-001",
+    "approval_scope": "LAB-020:contain_security_event",
+    "idempotency_key": "IDEMPOTENCY-21-001",
+    "expires_at": "2099-12-31T23:59:59Z"
+  },
+  "authority": {
+    "authorization_receipt": "AUTHZ-21-CURRENT",
+    "pep_receipt": "PEP-21-CURRENT",
+    "governance_receipt": "GOV-21-CURRENT",
+    "ownership_receipt": "OWNER-21-CURRENT",
+    "fencing_receipt": "FENCE-21-CURRENT",
+    "deployment_receipt": "DEPLOY-21-CURRENT",
+    "lifecycle_receipt": "LIFECYCLE-21-CURRENT",
+    "policy_receipt": "POLICY-21-CURRENT",
+    "resource_receipt": "RESOURCE-21-CURRENT"
+  },
+  "expected": {
+    "terminal_state": "RECONCILED",
+    "receiver_effect_count": 1,
+    "network_effect_count": 0
+  }
+}

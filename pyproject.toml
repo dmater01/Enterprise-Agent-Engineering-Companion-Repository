@@ -1,0 +1,6 @@
+[project]
+name = "enterprise-agent-engineering-companion"
+version = "0.0.0"
+description = "Pre-release companion implementation for Enterprise Agent Engineering v1.0.0"
+requires-python = ">=3.11,<3.13"
+dependencies = []

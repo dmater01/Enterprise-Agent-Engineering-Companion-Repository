@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "runtime": "CPython 3.11 standard library",
+  "runtime_dependencies": [],
+  "development_dependencies": [],
+  "containers": [],
+  "ci_dependencies": [
+    {
+      "name": "actions/checkout",
+      "version": "v4.2.2",
+      "commit": "11bd71901bbe5b1630ceea73d27597364c9af683",
+      "license": "MIT",
+      "scope": "hosted CI only"
+    },
+    {
+      "name": "actions/setup-python",
+      "version": "v5.6.0",
+      "commit": "a26af69be951a213d495a4c3e4e4022e16d87065",
+      "license": "MIT",
+      "scope": "hosted CI only"
+    }
+  ],
+  "external_services": ["GitHub Actions when separately activated"],
+  "network_required": false,
+  "license_review": "Companion assets are Apache-2.0. No third-party runtime package is included. Hosted CI references two commit-pinned MIT-licensed GitHub Actions"
+}

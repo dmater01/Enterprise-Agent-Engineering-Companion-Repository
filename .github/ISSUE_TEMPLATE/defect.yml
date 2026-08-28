@@ -1,0 +1,34 @@
+name: Companion defect
+description: Report a reproducible defect in a companion asset
+title: "[Defect]: "
+labels: [defect]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets, vulnerabilities, patient data, personal data, or private solutions.
+  - type: input
+    id: book-version
+    attributes:
+      label: Supported book version
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Companion asset and location
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Engineering or educational impact
+    validations:
+      required: true
+
